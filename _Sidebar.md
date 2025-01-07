@@ -1,4 +1,4 @@
-* [Main](Main)
+* [Home](Home)
 * [README](README)
 * Index
   * [README](README)
