@@ -1,5 +1,4 @@
 * [Home](Home)
-* [README](README)
 * Index
   * [README](README)
 * Logger
